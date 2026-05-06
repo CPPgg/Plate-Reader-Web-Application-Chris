@@ -5,6 +5,6 @@ account: termlab-applications
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 17310235
-bundleId: 11958743
+bundleId: 11958842
 url: https://termlab-applications.shinyapps.io/plate-reader-web-application-main/
 version: 1
