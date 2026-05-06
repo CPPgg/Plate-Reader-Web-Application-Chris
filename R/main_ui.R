@@ -311,7 +311,7 @@ main_ui <- function() {
 
         // Open bug report form
         $(document).on('click', '#bug_report_icon', function() {
-          window.open('https://forms.gle/odLZSkXPvjNz3aVx9', '_blank');
+          window.open('https://forms.gle/5Ksphz32STg4exab9', '_blank');
         });
 
         // =====================================
